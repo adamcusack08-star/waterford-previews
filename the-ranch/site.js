@@ -229,12 +229,12 @@
       "@context": "https://schema.org",
       "@type": "Restaurant",
       name: "The Ranch Restaurant",
-      url: location.href.split("#")[0],
+      url: location.origin + location.pathname,
       logo: new URL("img/ranch-logo.png", location.href).href,
       telephone: "+353 51 386 422",
       email: "info@ranch.ie",
       servesCuisine: ["Burgers", "Pizza", "Pasta"],
-      hasMenu: location.href.split("#")[0] + "#menu",
+      hasMenu: location.origin + location.pathname + "#menu",
       address: {
         "@type": "PostalAddress", streetAddress: "Strand Road, Tramore West", addressLocality: "Tramore",
         addressRegion: "Co. Waterford", postalCode: "X91 VW74", addressCountry: "IE"
