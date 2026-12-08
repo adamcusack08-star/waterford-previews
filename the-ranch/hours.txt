@@ -1,0 +1,26 @@
+# ============================================================
+#  THE RANCH: OPENING HOURS
+#  This file IS the opening hours on the website.
+#  Lines starting with # are notes for you. They never show.
+# ============================================================
+#
+#  Use 24-hour times:  16:00-21:00   (that's 4pm to 9pm)
+#  Two sittings in one day:  12:30-15:00, 17:00-21:00
+#  Not open that day:  closed
+#
+#  NOTICE: shows a banner at the top of the website, e.g.
+#    NOTICE: Closed 24th-26th December. Happy Christmas from all at The Ranch!
+#  Leave it blank (NOTICE: ) to show no banner.
+#
+#  These hours were copied from Google and Instagram in December 2026.
+# ============================================================
+
+Monday: 16:00-21:00
+Tuesday: closed
+Wednesday: closed
+Thursday: 16:00-21:00
+Friday: 12:30-21:00
+Saturday: 12:30-21:00
+Sunday: 12:30-20:00
+
+NOTICE:

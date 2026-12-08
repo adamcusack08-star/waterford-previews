@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Ranch Restaurant, Tramore | Burgers, Pizza &amp; Pasta on Strand Road</title>
+<meta name="description" content="Family-run restaurant on Strand Road, Tramore, Co. Waterford. Burgers, pizza, pasta, gluten-free options and a kids menu, a couple of minutes from Splashworld and the promenade.">
+<!-- Preview only: remove this line when the site goes live, so Google can list it -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="The Ranch Restaurant, Tramore">
+<meta property="og:description" content="Family-run comfort food on Tramore's Strand Road. Burgers, pizza, pasta and more.">
+<meta property="og:type" content="restaurant">
+<meta name="theme-color" content="#2b2622">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<!-- PREVIEW BAR: delete this whole block when the site goes live -->
+<div class="preview-bar" role="note">
+  <p><strong>Preview</strong> made for The Ranch by Adam Cusack. Photos are placeholders. <span class="gap-chip">Yellow boxes</span> show what still needs adding.</p>
+  <button type="button" class="preview-toggle" aria-pressed="false">Hide the yellow boxes</button>
+</div>
+
+<div class="notice" id="notice" hidden></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="The Ranch Restaurant, back to top">
+      <img src="img/ranch-logo.png" alt="Ranch Restaurant" width="870" height="488">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#gluten-free">Gluten free</a>
+      <a href="#story">Our story</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="btn btn-call" href="tel:+35351386422">Call <span class="hide-sm">(051) 386 422</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-img"
+         src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=1600&q=75&auto=format&fit=crop"
+         srcset="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=700&q=70&auto=format&fit=crop 700w,
+                 https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=1100&q=72&auto=format&fit=crop 1100w,
+                 https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=1600&q=75&auto=format&fit=crop 1600w"
+         sizes="100vw" alt="" fetchpriority="high" width="1600" height="1067">
+    <span class="photo-tag">Placeholder photo: swap for one of your own burgers</span>
+    <div class="wrap hero-inner">
+      <img class="hero-logo" src="img/ranch-logo.png" alt="The Ranch Restaurant" width="870" height="488">
+      <h1 id="hero-title">Family-run comfort food on Tramore's Strand Road</h1>
+      <p class="hero-sub">Burgers, pizzas, pasta and plenty more, around the corner from Splashworld and a five-minute walk from the prom.</p>
+      <p class="open-status" id="open-status" aria-live="polite">Checking today's hours&hellip;</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#menu">See the menu</a>
+        <a class="btn btn-ghost" href="tel:+35351386422">Call to book</a>
+      </div>
+      <p class="hero-note">Walk in, or call ahead to book a table.
+        <span class="gap gap-inline">Check: is that how bookings work?</span></p>
+    </div>
+  </section>
+
+  <!-- QUICK FACTS -->
+  <section class="facts" aria-label="At a glance">
+    <ul class="wrap facts-list">
+      <li><span class="fact-big">4.4<span aria-hidden="true">&#9733;</span></span><span>from 622 Google reviews</span></li>
+      <li><span class="fact-big">98%</span><span>recommend us on Facebook</span></li>
+      <li><span class="fact-icon" aria-hidden="true">GF</span><span>Gluten-free options</span></li>
+      <li><span class="fact-icon" aria-hidden="true">&#9787;</span><span>Kids menu</span></li>
+      <li><span class="fact-icon" aria-hidden="true">&#8599;</span><span>Collection available</span></li>
+      <li><span class="fact-icon" aria-hidden="true">&#9855;</span><span>Wheelchair accessible</span></li>
+    </ul>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-head on-wood">
+        <h2 id="menu-title" class="brush brush-orange">Our Menu</h2>
+        <p class="menu-updated" id="menu-updated"></p>
+      </div>
+
+      <div class="specials" id="specials" aria-labelledby="specials-title">
+        <h3 id="specials-title">This week's specials</h3>
+        <div id="specials-body"></div>
+      </div>
+
+      <nav class="menu-chips" id="menu-chips" aria-label="Menu sections"></nav>
+      <div class="menu-filters" id="menu-filters" hidden>
+        <span>Show only:</span>
+        <button type="button" data-filter="GF" aria-pressed="false">Gluten free</button>
+        <button type="button" data-filter="V" aria-pressed="false">Vegetarian</button>
+        <button type="button" data-filter="VG" aria-pressed="false">Vegan</button>
+      </div>
+
+      <div id="menu-body" class="menu-body">
+        <p class="menu-loading">Loading the menu&hellip;</p>
+      </div>
+
+      <div class="allergens paper">
+        <h3>Allergens</h3>
+        <p>Every dish lists its allergens by number. If you have an allergy, please tell your server before you order.</p>
+        <ol class="allergen-key">
+          <li>Peanuts</li><li>Milk</li><li>Eggs</li><li>Fish</li><li>Crustaceans</li><li>Molluscs</li><li>Soya</li>
+          <li>Gluten</li><li>Sesame</li><li>Celery</li><li>Mustard</li><li>Lupin</li><li>Sulphites</li><li>Tree nuts</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLUTEN FREE -->
+  <section class="band band-blue" id="gluten-free" aria-labelledby="gf-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="gf-title">Gluten free? Come on in.</h2>
+        <p>Gluten free is one of the things our guests mention most. Reviewers talk about gluten-free pizzas, burgers, pasta and fries, and gluten-free meals for kids too.</p>
+        <p>Just tell your server when you order.</p>
+        <p class="gap">To add: which dishes can be made gluten free, and what the kitchen does to keep them separate. Coeliacs will look for this, so only say what's always true.</p>
+      </div>
+      <figure class="photo">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=900&q=70&auto=format&fit=crop" alt="" width="900" height="600">
+        <figcaption class="photo-tag">Placeholder photo: your own pizza here</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <h2 id="reviews-title" class="brush brush-pink">What people say</h2>
+      <div class="rating-cards">
+        <a class="rating-card" href="https://maps.google.com/?cid=4503827681563065299" target="_blank" rel="noopener">
+          <span class="rating-big">4.4<span aria-hidden="true"> &#9733;</span></span>
+          <span>622 reviews on Google</span>
+          <span class="rating-link">Read them &rarr;</span>
+        </a>
+        <a class="rating-card" href="https://www.facebook.com/theranchtramore/reviews" target="_blank" rel="noopener">
+          <span class="rating-big">98%</span>
+          <span>recommend us, from 226 Facebook reviews</span>
+          <span class="rating-link">Read them &rarr;</span>
+        </a>
+        <div class="rating-card rating-plain">
+          <span class="rating-big">234</span>
+          <span>Google reviews mention our <strong>friendly staff</strong></span>
+        </div>
+      </div>
+      <div class="quotes">
+        <blockquote class="gap">To add: your 3 favourite reviews, with first names. Ask the reviewers first, or pick ones you're happy to quote.</blockquote>
+        <blockquote class="gap hide-sm">Review 2</blockquote>
+        <blockquote class="gap hide-sm">Review 3</blockquote>
+      </div>
+      <p class="small-print">Ratings as of December 2026.</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story" aria-labelledby="story-title">
+    <div class="wrap split">
+      <figure class="photo gap gap-photo">
+        <span>To add: a photo of the family or the team, ideally in the restaurant</span>
+      </figure>
+      <div>
+        <h2 id="story-title" class="brush brush-green">A family-run restaurant</h2>
+        <p>The Ranch is a local, family-run restaurant serving good comfort food, right on Strand Road in Tramore.</p>
+        <div class="gap">
+          <p><strong>To add: your story, in 2 or 3 short paragraphs.</strong> For example:</p>
+          <ul>
+            <li>Who runs The Ranch, and how did it start?</li>
+            <li>Why Tramore, and why burgers and pizza?</li>
+            <li>Who's in the kitchen? What's the dish you're proudest of?</li>
+          </ul>
+          <p>People love knowing who's behind a place, and it's the one thing a chain can't copy.</p>
+        </div>
+        <h3>Our local suppliers</h3>
+        <ul class="suppliers">
+          <li><strong>Tramore Butchers</strong> <span>meat</span></li>
+          <li><strong>Granstown Nurseries</strong> <span>tomatoes</span></li>
+          <li><strong>Brendan Walsh</strong> <span>fruit &amp; veg</span></li>
+          <li><strong>Trá Coffee Roasters</strong> <span>coffee</span></li>
+        </ul>
+        <p class="gap gap-inline">Check: these are from your 2023 menu. Are they all still your suppliers?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTIES & MUSIC -->
+  <section class="band band-yellow" aria-labelledby="events-title">
+    <div class="wrap">
+      <h2 id="events-title">Parties, groups &amp; live music</h2>
+      <div class="cards-2">
+        <div class="card">
+          <h3>Book your party</h3>
+          <p class="gap">To add: birthdays, communions, groups? How many people fit, and how do people book? (Your Instagram has a "book your party" highlight.)</p>
+          <a class="btn btn-dark" href="tel:+35351386422">Call (051) 386 422</a>
+        </div>
+        <div class="card">
+          <h3>Live music</h3>
+          <p class="gap">To add: when is there live music, and who plays? (Your Instagram has a "live music" highlight.) If it changes often, point people to Instagram for dates.</p>
+          <a class="btn btn-dark" href="https://www.instagram.com/ranch_restaurant/" target="_blank" rel="noopener">See Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAMORE -->
+  <section class="tramore" aria-labelledby="tramore-title">
+    <div class="wrap">
+      <h2 id="tramore-title" class="brush brush-blue">Make a day of it in Tramore</h2>
+      <p class="lead">The Ranch sits in the middle of Tramore's seaside fun, so it's an easy stop before or after the beach.</p>
+      <ul class="places">
+        <li class="place">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1786282082275-85a9b2158e78?w=600&q=65&auto=format&fit=crop" alt="" width="600" height="400">
+          <div><h3>Tramore Beach</h3><p>5 km of sandy beach, with a Blue Flag for 2026 and lifeguards in summer. Five minutes' walk.</p></div>
+        </li>
+        <li class="place">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1696929301875-9af8da2fbcbd?w=600&q=65&auto=format&fit=crop" alt="" width="600" height="400">
+          <div><h3>Splashworld &amp; the amusements</h3><p>The water park and the amusement park are just around the corner, about 150 m away.</p></div>
+        </li>
+        <li class="place">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1696929301857-4466f4a7e9e9?w=600&q=65&auto=format&fit=crop" alt="" width="600" height="400">
+          <div><h3>Doneraile Walk</h3><p>A 2 km clifftop path with views over the bay. Work up an appetite, then come back for a burger.</p></div>
+        </li>
+        <li class="place">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1637952586463-b5ba87cf9e97?w=600&q=65&auto=format&fit=crop" alt="" width="600" height="400">
+          <div><h3>The Metal Man</h3><p>Tramore's famous 3-metre sailor on his tower at Newtown Cove, watching over the bay.</p></div>
+        </li>
+      </ul>
+      <p class="small-print">Photos are placeholders. Your own photos of Tramore would be better.</p>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <h2 id="visit-title" class="brush brush-orange">Find us</h2>
+      <div class="visit-grid">
+        <div class="visit-card paper">
+          <h3>Address</h3>
+          <address>The Ranch Restaurant<br>Strand Road, Tramore West<br>Tramore, Co. Waterford<br>X91 VW74</address>
+          <p><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ranch+Restaurant+Strand+Road+Tramore+X91+VW74" target="_blank" rel="noopener">Get directions</a></p>
+          <h3>Contact</h3>
+          <p><a href="tel:+35351386422">(051) 386 422</a><br><a href="mailto:info@ranch.ie">info@ranch.ie</a></p>
+          <p class="socials">
+            <a href="https://www.facebook.com/theranchtramore/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/ranch_restaurant/" target="_blank" rel="noopener">Instagram</a>
+          </p>
+          <p class="gap gap-inline">Parking: to add, where's best to park?</p>
+        </div>
+
+        <div class="visit-card paper">
+          <h3>Opening hours</h3>
+          <table class="hours" id="hours-table" aria-describedby="hours-note">
+            <tbody><tr><td>Loading&hellip;</td></tr></tbody>
+          </table>
+          <p class="small-print" id="hours-note">Hours can change for holidays and the summer season. Check our Facebook for updates.</p>
+          <p class="gap gap-inline">Check: do your hours change in summer?</p>
+          <h3>Accessibility</h3>
+          <ul class="ticks">
+            <li>Wheelchair-accessible entrance</li>
+            <li>Wheelchair-accessible seating</li>
+            <li>Wheelchair-accessible toilet</li>
+            <li>Wheelchair-accessible car park</li>
+          </ul>
+        </div>
+
+        <div class="map-wrap">
+          <button type="button" class="map-shield"><span>Tap to move the map</span></button>
+          <iframe title="Map showing The Ranch on Strand Road, Tramore" loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-7.1545%2C52.1580%2C-7.1425%2C52.1640&amp;layer=mapnik&amp;marker=52.16094%2C-7.14852"></iframe>
+          <a class="small-print" href="https://www.openstreetmap.org/?mlat=52.16094&amp;mlon=-7.14852#map=17/52.16094/-7.14852" target="_blank" rel="noopener">View larger map</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" aria-labelledby="faq-title">
+    <div class="wrap narrow">
+      <h2 id="faq-title" class="brush brush-green">Good to know</h2>
+      <details>
+        <summary>Do I need to book?</summary>
+        <p>You're welcome to walk in. It gets busy, especially on summer weekends, so it's worth calling ahead on <a href="tel:+35351386422">(051) 386 422</a>.</p>
+        <p class="gap gap-inline">Check: is this right?</p>
+      </details>
+      <details>
+        <summary>Do you do takeaway?</summary>
+        <p>Yes, you can order food to collect. Call us on <a href="tel:+35351386422">(051) 386 422</a>.</p>
+        <p class="gap gap-inline">Check: is ordering by phone the best way? The online ordering link on your Instagram (ranch.touchtakeaway.net) shows a "page not found" error.</p>
+      </details>
+      <details>
+        <summary>Do you have gluten-free options?</summary>
+        <p>Yes. Many of our dishes can be made gluten free. Just tell your server. <a href="#gluten-free">More about gluten free</a>.</p>
+      </details>
+      <details>
+        <summary>Is there a kids menu?</summary>
+        <p>Yes, we have a kids menu, and families are very welcome.</p>
+      </details>
+      <details>
+        <summary>Is The Ranch wheelchair accessible?</summary>
+        <p>Yes. The entrance, seating, toilet and car park are all wheelchair accessible.</p>
+      </details>
+      <details>
+        <summary>Can I sit outside?</summary>
+        <p>Yes, we have outdoor seating.</p>
+        <p class="gap gap-inline">Check: how many tables, and is it covered?</p>
+      </details>
+      <details>
+        <summary>Do you sell gift vouchers?</summary>
+        <p class="gap">To add: yes or no, and how to buy them. Very handy to have up before Christmas.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="img/ranch-logo.png" alt="Ranch Restaurant" width="870" height="488" loading="lazy">
+    <p>Strand Road, Tramore West, Tramore, Co. Waterford, X91 VW74<br>
+      <a href="tel:+35351386422">(051) 386 422</a> &middot; <a href="mailto:info@ranch.ie">info@ranch.ie</a></p>
+    <p class="small-print">&copy; <span id="year">2026</span> The Ranch Restaurant, Tramore. Website by Adam Cusack.</p>
+  </div>
+</footer>
+
+<!-- Phone action bar (shows on small screens) -->
+<nav class="action-bar" aria-label="Quick actions">
+  <a href="tel:+35351386422"><span aria-hidden="true">&#9742;</span>Call</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Ranch+Restaurant+Strand+Road+Tramore+X91+VW74" target="_blank" rel="noopener"><span aria-hidden="true">&#10148;</span>Directions</a>
+  <a href="#menu"><span aria-hidden="true">&#9776;</span>Menu</a>
+  <a href="#visit"><span aria-hidden="true">&#9719;</span>Hours</a>
+</nav>
+
+<noscript><p class="noscript">The menu and opening hours need JavaScript. Call us on (051) 386 422.</p></noscript>
+<script src="site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+# ============================================================
+#  THE RANCH: MENU
+#  This file IS the menu on the website. Change it, save it,
+#  and the website changes. Nothing else needs touching.
+# ============================================================
+#
+#  Lines starting with # are notes for you. They never show on the website.
+#
+#  HOW A DISH IS WRITTEN (one dish per line, parts split by | ):
+#
+#    Name | Short description | Price | Allergens | Tags
+#
+#    Example:
+#    Classic Ranch | Beef patty, tomato, crispy bacon, onion rings | €14.50 | 2,3,8 | GF
+#
+#  Allergens: the numbers from your paper menu (1 Peanuts, 2 Milk, 3 Eggs,
+#  4 Fish, 5 Crustaceans, 6 Molluscs, 7 Soya, 8 Gluten, 9 Sesame,
+#  10 Celery, 11 Mustard, 12 Lupin, 13 Sulphites, 14 Tree nuts).
+#
+#  Tags (optional, add any that apply, split by commas):
+#    GF  = can be made gluten free
+#    V   = vegetarian
+#    VG  = vegan
+#    HOT = spicy
+#
+#  You can leave the description, price, allergens or tags empty,
+#  but keep the | marks in place, e.g.  Fries | | €4.00 | |
+#
+#  A new section starts with  == Section name
+#  To add a note under a section heading:  NOTE: All pizzas are 12"
+# ============================================================
+
+UPDATED: Not yet - add the date you last changed this menu
+
+== This week's specials
+# Specials change weekly. Delete old ones and add new ones here.
+# Example:  Ranch Chowder | Fresh fish, potato, cream | €9.50 | 2,4,10 |
+
+== Starters
+# Example:  Garlic Mushrooms | Breaded, with garlic aioli | €8.50 | 2,3,8 | V
+
+== Salads
+
+== Flatbreads
+
+== Pasta
+
+== Burgers
+
+== Pizzas
+
+== Sides & Fries
+
+== Dips
+
+== Desserts
+
+== Ice Cream
+
+== Kids Menu
+# This note came from your old kids menu. Change it or delete it if it's not right any more.
+NOTE: For children aged 12 and under
+
+== Drinks
